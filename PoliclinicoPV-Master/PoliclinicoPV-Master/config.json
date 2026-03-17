@@ -1,0 +1,9 @@
+{
+  "database": {
+    "server": "localhost",
+    "port": "3306",
+    "database": "policlinico_pv",
+    "user": "policlinico_app",
+    "password": "Psswrd7845"
+  }
+}
